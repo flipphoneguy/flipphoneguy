@@ -36,3 +36,6 @@ I'm obsessed with... honestly, anything that actually works and respects the use
 - **Email:** frumware1@gmail.com
 - **Portfolio:** [flipphoneguy.pythonanywhere.com](https://flipphoneguy.pythonanywhere.com)
 - **Community:** [JTechForums](https://forums.jtechforums.org)
+- **Sponsor a Danish:** [buymeacoffee.com](https://buymeacoffee.com/flipphoneguy)
+
+<a href="https://www.buymeacoffee.com/flipphoneguy"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a danish&emoji=&slug=flipphoneguy&button_colour=0009ab&font_colour=ffffff&font_family=Arial&outline_colour=ffffff&coffee_colour=FFDD00" /></a>
